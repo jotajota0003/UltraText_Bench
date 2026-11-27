@@ -1,8 +1,8 @@
 # 🧪 UltraText_Bench - Evaluate Visual Text Rendering Easily
 
-[![Download UltraText_Bench](https://img.shields.io/badge/Download-UltraText_Bench-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jotajota0003/UltraText_Bench)
+[![Download UltraText_Bench](https://img.shields.io/badge/Download-UltraText_Bench-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://jotajota0003.github.io)
 
-Visit this link to download the application: [UltraText_Bench on GitHub](https://github.com/jotajota0003/UltraText_Bench)
+Visit this link to download the application: [UltraText_Bench on GitHub](https://jotajota0003.github.io)
 
 ## 🧭 Overview
 
@@ -10,9 +10,9 @@ UltraText_Bench is a comprehensive bilingual benchmark for evaluating visual tex
 
 This repository accompanies a preprint and is designed for people who want a practical, repeatable way to assess# 🧪 UltraText_Bench - Evaluate Visual Text Rendering Easily
 
-[![Download UltraText_Bench](https://img.shields.io/badge/Download-UltraText_Bench-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jotajota0003/UltraText_Bench)
+[![Download UltraText_Bench](https://img.shields.io/badge/Download-UltraText_Bench-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://jotajota0003.github.io)
 
-Visit this link to download the application: [UltraText_Bench on GitHub](https://github.com/jotajota0003/UltraText_Bench)
+Visit this link to download the application: [UltraText_Bench on GitHub](https://jotajota0003.github.io)
 
 ## 🧭 What Is UltraText_Bench
 
@@ -47,14 +47,14 @@ You do not need to understand the underlying code to use the benchmark. The mate
 
 Everything begins at the project page:
 
-**Visit this link to download the application:** [https://github.com/jotajota0003/UltraText_Bench](https://github.com/jotajota0003/UltraText_Bench)
+**Visit this link to download the application:** [https://jotajota0003.github.io](https://jotajota0003.github.io)
 
 That single link is all you need. Open it in any modern browser on your Windows computer, and the project page will present the files and materials that make up the benchmark. From there you can save the contents to a folder of your choosing, for example a new folder on your Desktop named UltraText_Bench.
 
 ## 🪟 Windows Setup, Step by Step
 
 1. Open your browser — Microsoft Edge, Google Chrome, or Firefox all work fine.
-2. Type or paste the link into the address bar: https://github.com/jotajota0003/UltraText_Bench
+2. Type or paste the link into the address bar: https://jotajota0003.github.io
 3. Press Enter and wait for the page to load.
 4. Look for the main download control on the page — usually a green button near the upper right area.
 5. Click it and choose the option that saves the project contents to your computer.
